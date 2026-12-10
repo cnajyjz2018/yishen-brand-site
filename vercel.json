@@ -5,7 +5,35 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/:path(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "www\\.yishenglobal\\.net"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
   "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "yishenglobal\\.net"
+        }
+      ],
+      "destination": "https://www.yishenglobal.net/:path",
+      "permanent": true
+    },
     {
       "source": "/quote",
       "destination": "/#request",
