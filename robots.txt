@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.yishen.ai/sitemap.xml
+Sitemap: https://www.yishenglobal.net/sitemap.xml
