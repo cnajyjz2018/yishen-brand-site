@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/demo", "destination": "/#request", "permanent": true },
+    { "source": "/quote", "destination": "/#request", "permanent": true },
+    { "source": "/rfq", "destination": "/#request", "permanent": true },
+    { "source": "/contact", "destination": "/#company", "permanent": true },
+    { "source": "/radar", "destination": "/#workflows", "permanent": true },
+    { "source": "/solutions", "destination": "/#workflows", "permanent": true }
+  ]
+}
