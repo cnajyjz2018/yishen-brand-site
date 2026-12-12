@@ -1,0 +1,1 @@
+{"redirects": [{"source": "/furniture", "destination": "https://yishen.ai/", "permanent": false}, {"source": "/furniture/:path*", "destination": "https://yishen.ai/", "permanent": false}]}
